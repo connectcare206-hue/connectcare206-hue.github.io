@@ -1,9 +1,19 @@
-
 {
-  "rewrites": [
+  "redirects": [
     {
-      "source": "/(.*)",
-      "destination": "/index.html"
+      "source": "/dedicated-developers",
+      "destination": "/ai-it-solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/qa-testing",
+      "destination": "/ai-it-solutions",
+      "statusCode": 301
+    },
+    {
+      "source": "/devops-engineering",
+      "destination": "/ai-it-solutions",
+      "statusCode": 301
     }
   ]
 }
