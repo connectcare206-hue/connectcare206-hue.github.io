@@ -1,48 +1,258 @@
 [
- {"slug":"remote-staffing-australia","name":"Remote Staffing Australia",
-  "title":"Remote Staffing Australia | Hire Remote Staff from India | ConnectCare",
-  "description":"Remote staffing for Australian businesses. Hire skilled remote accountants, solar sales, support and IT staff from India with ConnectCare Services.",
-  "h1":"Remote Staffing Solutions for Australian Businesses",
-  "intro":"ConnectCare Services helps Australian businesses hire dedicated remote professionals from India. We source, vet and onboard staff so you can grow your team without the full cost and delay of local hiring.",
-  "sections":[
-   {"h":"Hire Remote Staff from India","p":"Remote staff work as an extension of your team, using your tools and processes. You interview the final shortlist and make the hiring decision."},
-   {"h":"Australian Working Hours","p":"India is roughly 4.5 to 5.5 hours behind eastern Australia, depending on daylight saving. Remote staff can work shifts aligned to your business hours, so your customers and team get same-day responses."},
-   {"h":"Roles We Recruit","list":["Solar sales professionals and appointment setters","Accountants and bookkeepers","Customer support representatives","Digital marketing and SEO specialists","IT professionals and developers"]}],
-  "faqs":[
-   {"q":"Can remote staff work Australian hours?","a":"Yes. Shifts can be arranged to overlap with your business hours. Agree the schedule with us before hiring."},
-   {"q":"How much can I save compared with hiring locally?","a":"Businesses can reduce staffing costs by up to 70% compared with equivalent local hiring, depending on role and employment model."},
-   {"q":"Do I choose the final hire?","a":"Yes. We shortlist vetted candidates and you interview them and make the final decision."}]},
- {"slug":"recruitment-outsourcing","name":"Recruitment Outsourcing India",
-  "title":"Recruitment Outsourcing India | ConnectCare Services",
-  "description":"Outsource recruitment to India. ConnectCare Services handles sourcing, vetting and onboarding for businesses in Australia, the UK, the USA and worldwide.",
-  "h1":"Recruitment Outsourcing from India",
-  "intro":"Hand the sourcing, screening and onboarding of candidates to our India-based recruitment team. You stay in control of the final decision while we do the legwork.",
-  "sections":[
-   {"h":"What Recruitment Outsourcing Covers","list":["Role specification and job briefs","Candidate sourcing and screening","Technical tests and behavioural interviews","Shortlist presentation and interview coordination","Contracts and onboarding support"]},
-   {"h":"Who It Suits","p":"Growing businesses without an in-house recruiter, and teams that need to fill remote or offshore roles quickly across Australia, the UK and the USA."}],
-  "faqs":[
-   {"q":"What is recruitment outsourcing?","a":"It means an external team manages part or all of your hiring process, from sourcing candidates to onboarding."},
-   {"q":"Which countries do you serve?","a":"We work with businesses in Australia, the UK, the USA and other markets."}]},
- {"slug":"solar-staffing-australia","name":"Solar Staffing Australia",
-  "title":"Solar Sales Staff for Australian Companies | ConnectCare Services",
-  "description":"Hire remote solar sales staff and appointment setters from India for Australian solar companies. Reduce staffing costs with ConnectCare Services.",
-  "h1":"Remote Solar Sales Staff for Australian Solar Companies",
-  "intro":"Australian solar companies need consistent lead follow-up and booked appointments. ConnectCare Services recruits remote sales and support staff from India to cover that workload at a lower staffing cost.",
-  "sections":[
-   {"h":"Roles for Solar Businesses","list":["Appointment setters","Lead qualification and follow-up","Solar sales support","Customer support and after-sales","Admin and data entry"]},
-   {"h":"Why Remote Staff Work for Solar","p":"Lead response speed matters in solar sales. Dedicated remote staff can follow up leads during your business hours without adding local payroll overhead."}],
-  "faqs":[
-   {"q":"Can remote staff call Australian leads?","a":"Yes, staff can be hired for outbound follow-up in Australian hours. Check call and privacy rules that apply to your business."},
-   {"q":"How fast can I start?","a":"Timing depends on the role. Tell us your requirements and we will give a realistic timeline."}]},
- {"slug":"remote-accountants-australia","name":"Remote Accountants Australia",
-  "title":"Remote Accountants & Bookkeepers for Australia | ConnectCare Services",
-  "description":"Hire remote accountants and bookkeepers from India for Australian businesses and firms. Vetted candidates, flexible hours, lower staffing costs.",
-  "h1":"Hire Remote Accountants and Bookkeepers for Your Australian Business",
-  "intro":"Accounting firms and businesses in Australia use remote accountants from India for bookkeeping, reconciliations and reporting. We recruit and vet candidates so you can build a dedicated back-office team.",
-  "sections":[
-   {"h":"Accounting Roles We Recruit","list":["Bookkeepers","Accounts payable and receivable officers","Payroll and BAS preparation support","Accountants for reporting and reconciliation"]},
-   {"h":"Software Experience","p":"Tell us which software your team uses, such as Xero or MYOB, and we will screen candidates for that experience."}],
-  "faqs":[
-   {"q":"Are the candidates familiar with Australian accounting?","a":"Experience varies by candidate. We screen against your requirements, and you decide who to hire."},
-   {"q":"Is my client data safe?","a":"Agree access controls, confidentiality terms and tools with your remote staff before they start."}]}
+  {
+    "slug": "dental-appointment-setting",
+    "name": "Dental Appointment Setting",
+    "title": "Dental Appointment Setters for Practices | ConnectCare",
+    "description": "Give your dental team support for patient inquiries, appointment scheduling, confirmations and follow-ups with remote appointment setters from ConnectCare.",
+    "h1": "Dental Appointment Setting Support for Busy Practices",
+    "imageAlt": "ConnectCare remote staffing support for dental appointment scheduling",
+    "intro": "Help patients reach the right person and make it easier to book care. ConnectCare helps dental practices find remote appointment-setting staff for inquiries, scheduling, confirmations and timely follow-up.",
+    "related": [
+      "accounting-appointment-setting",
+      "digital-marketing-seo",
+      "ai-it-solutions"
+    ],
+    "sections": [
+      {
+        "h": "Support for Dental Clinics and Groups",
+        "p": "For dental clinics, independent practices and multi-location groups that want consistent help managing patient inquiries and appointment workflows. Your practice defines clinical guidance, access rules and communication standards."
+      },
+      {
+        "h": "Patient Booking Tasks",
+        "list": [
+          "Respond to new patient inquiries using your approved scripts",
+          "Schedule appointments using your practice calendar and availability",
+          "Confirm upcoming visits and share information your team approves",
+          "Follow up with patients who requested a call or did not complete booking",
+          "Return missed calls and qualify booking requests before routing them"
+        ]
+      },
+      {
+        "h": "Benefits for Your Front Desk",
+        "p": "A dedicated remote team member can help in-office staff spend more time with patients on site. You set the schedule, tools, escalation process and information staff may access."
+      },
+      {
+        "h": "How the Hiring Process Works",
+        "list": [
+          "Tell us your hours, call volume, systems and communication needs",
+          "We source and screen candidates against your brief",
+          "You interview shortlisted candidates and choose the hire",
+          "Your practice trains the hire on scripts, systems and privacy requirements"
+        ]
+      },
+      {
+        "h": "Why ConnectCare",
+        "p": "ConnectCare is a staffing and recruitment partner. We help businesses find remote professionals from India. Your practice should define patient privacy, consent and applicable healthcare requirements before access is granted."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can a remote appointment setter book dental visits?",
+        "a": "Yes. The role can include scheduling with your calendar, availability rules and approved scripts. Your practice sets the process and access."
+      },
+      {
+        "q": "Can they follow up on missed calls and inquiries?",
+        "a": "Yes. Missed-call callbacks, inquiry follow-ups and appointment confirmations can be included in the role."
+      },
+      {
+        "q": "Do they provide dental or clinical advice?",
+        "a": "No. The role is administrative and appointment-focused. Clinical questions should go to qualified dental staff."
+      },
+      {
+        "q": "How should patient information be handled?",
+        "a": "Your practice should define privacy requirements, written agreements, access controls and training before staff handle patient information."
+      }
+    ]
+  },
+  {
+    "slug": "accounting-appointment-setting",
+    "name": "Accounting Appointment Setting",
+    "title": "Appointment Setters for CPAs & Accountants | ConnectCare",
+    "description": "Connect CPA, bookkeeping and accounting prospects with your firm using remote staff for lead qualification, consultation scheduling and follow-up.",
+    "h1": "Appointment Setting for CPAs, Bookkeepers and Accountants",
+    "imageAlt": "ConnectCare remote staffing for accounting consultations and prospect follow-up",
+    "intro": "Help the right prospects get a timely conversation with your firm. ConnectCare helps accounting practices hire remote staff to qualify inquiries, arrange consultations and keep follow-ups organized.",
+    "related": [
+      "dental-appointment-setting",
+      "digital-marketing-seo",
+      "ai-it-solutions"
+    ],
+    "sections": [
+      {
+        "h": "For CPA Firms and Bookkeeping Businesses",
+        "p": "For CPA firms, bookkeeping companies, accounting firms and independent accountants that want support at the first step of their client pipeline. Your firm defines its services, lead criteria and handoff rules."
+      },
+      {
+        "h": "Prospect and Calendar Support",
+        "list": [
+          "Respond to prospective client inquiries using approved information",
+          "Ask agreed qualification questions and record the answers",
+          "Schedule consultations based on advisor availability",
+          "Follow up with prospects who need a reminder or next step",
+          "Maintain calendars and pass notes to the right team member"
+        ]
+      },
+      {
+        "h": "Benefits for Your Team",
+        "p": "A remote appointment setter can help your team respond consistently while accountants focus on client work. Your firm retains control of pricing, eligibility decisions, professional advice and client engagements."
+      },
+      {
+        "h": "How the Hiring Process Works",
+        "list": [
+          "Share target clients, hours, calendar tools and qualification criteria",
+          "We source and screen candidates for communication and scheduling skills",
+          "You interview the shortlist and choose the candidate",
+          "Your firm trains the hire on approved responses and escalation paths"
+        ]
+      },
+      {
+        "h": "Why ConnectCare",
+        "p": "ConnectCare supports remote staffing and recruitment from India. We help you find candidates for your workflow; your firm manages the calendar, client relationships and any regulated accounting advice."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the appointment setter qualify leads?",
+        "a": "Yes. Define qualification questions and what to record, then route prospects using your process."
+      },
+      {
+        "q": "Can they manage consultations on our calendar?",
+        "a": "Yes. Calendar scheduling and reminders can be included. Your firm controls availability, permissions and booking rules."
+      },
+      {
+        "q": "Will they provide tax or accounting advice?",
+        "a": "No. The role focuses on intake, scheduling and follow-up. Advice stays with your qualified accounting team."
+      },
+      {
+        "q": "Can this support an independent practice?",
+        "a": "Yes. The role can suit the inquiry volume, services and schedule of an independent accountant or larger firm."
+      }
+    ]
+  },
+  {
+    "slug": "digital-marketing-seo",
+    "name": "Digital Marketing & SEO Staffing",
+    "title": "Digital Marketing & SEO Staffing | ConnectCare",
+    "description": "Hire remote marketing and SEO talent to support keyword research, on-page and technical SEO, local search, content workflows and lead generation.",
+    "h1": "Remote Digital Marketing and SEO Talent",
+    "imageAlt": "ConnectCare remote staffing for digital marketing and SEO roles",
+    "intro": "Build capacity for your marketing roadmap with remote professionals matched to your needs. ConnectCare helps businesses find marketing and SEO talent to support research, optimization, content and campaign workflows.",
+    "related": [
+      "ai-it-solutions",
+      "dental-appointment-setting",
+      "accounting-appointment-setting"
+    ],
+    "sections": [
+      {
+        "h": "SEO and Marketing Roles",
+        "p": "This staffing service helps businesses hire remote marketing professionals to work within their own strategy and tools. Roles may support:",
+        "list": [
+          "Keyword and competitor research",
+          "On-page SEO checks, metadata and content optimization",
+          "Technical SEO audits and issue tracking",
+          "Local SEO listings and location-page workflows",
+          "Content calendars, briefs and publishing coordination",
+          "Campaign reporting, traffic analysis and lead-generation support"
+        ]
+      },
+      {
+        "h": "Support Your Growth Strategy",
+        "p": "Add capacity for recurring research and execution tasks so your team can focus on priorities. Rankings, traffic and lead volumes depend on many factors; no performance outcome is guaranteed."
+      },
+      {
+        "h": "How the Hiring Process Works",
+        "list": [
+          "Describe your channels, tools, audience and deliverables",
+          "We source candidates with relevant marketing skills",
+          "You review experience, interview and choose your hire",
+          "Your team sets goals, approves content and monitors results"
+        ]
+      },
+      {
+        "h": "Why ConnectCare",
+        "p": "ConnectCare helps businesses recruit remote professionals from India. Your team retains strategy, approvals, accounts and campaign ownership; we help find talent that fits your operating model."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does ConnectCare run SEO campaigns for clients?",
+        "a": "ConnectCare provides staffing and recruitment support. We help find professionals who can support your SEO and marketing workflows under your direction."
+      },
+      {
+        "q": "Can candidates support technical and local SEO?",
+        "a": "You can specify technical, on-page, local-search and research skills, and we screen against that brief."
+      },
+      {
+        "q": "Can you guarantee higher rankings or more leads?",
+        "a": "No. Results depend on competition, site quality, budgets and other factors. We do not guarantee rankings or traffic."
+      },
+      {
+        "q": "What should we prepare before hiring?",
+        "a": "Define goals, channels, tools, approvals, reporting expectations and the tasks your new team member will own."
+      }
+    ]
+  },
+  {
+    "slug": "ai-it-solutions",
+    "name": "AI & IT Staffing",
+    "title": "AI & IT Solutions for Growing Businesses | ConnectCare",
+    "description": "Find remote AI and IT talent for automation, chatbot, integration, technical support and technology consulting workflows matched to your business needs.",
+    "h1": "Remote AI and IT Talent for Growing Businesses",
+    "imageAlt": "ConnectCare remote staffing for AI, IT support and technology roles",
+    "intro": "Bring in the technical skills your team needs to explore automation and improve everyday operations. ConnectCare helps businesses recruit remote AI and IT professionals for roles defined by your requirements.",
+    "related": [
+      "digital-marketing-seo",
+      "dental-appointment-setting",
+      "accounting-appointment-setting"
+    ],
+    "sections": [
+      {
+        "h": "AI and IT Roles You Can Recruit",
+        "p": "ConnectCare is a staffing and recruitment partner, not a managed IT or software implementation provider. We can help source talent to support:",
+        "list": [
+          "AI-assisted business process and workflow automation",
+          "Chatbot planning, configuration and conversation support",
+          "Integration and data workflow tasks",
+          "IT helpdesk and user support",
+          "Technology research and consulting support",
+          "Business process mapping and optimization"
+        ]
+      },
+      {
+        "h": "Practical Support for Your Team",
+        "p": "Remote professionals can help maintain a defined backlog, support users and move agreed technical tasks forward. You set architecture, security requirements, tool access and technical approvals."
+      },
+      {
+        "h": "How the Hiring Process Works",
+        "list": [
+          "Share the problem, systems, skills and security expectations",
+          "We source and screen candidates against the role",
+          "You interview candidates and select the person who fits",
+          "Your team owns onboarding, implementation decisions and priorities"
+        ]
+      },
+      {
+        "h": "Why ConnectCare",
+        "p": "We help businesses find remote talent from India for roles that fit their teams. Clear requirements, controlled access and your technical review process support a practical engagement."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does ConnectCare build AI chatbots or provide managed IT support?",
+        "a": "ConnectCare provides staffing and recruitment support. We can help you find talent for chatbot, automation or IT roles that your team manages."
+      },
+      {
+        "q": "Can you source staff for AI automation projects?",
+        "a": "Share the tools, experience and responsibilities required. We use that brief to identify and screen candidates."
+      },
+      {
+        "q": "Who controls system security and access?",
+        "a": "Your business sets access permissions, security policies, approvals and training before a hire works with company systems or data."
+      },
+      {
+        "q": "Can the role include ongoing IT support?",
+        "a": "Yes, if required. Define service hours, support channels, escalation criteria and responsibilities before recruiting."
+      }
+    ]
+  }
 ]
