@@ -88,6 +88,15 @@ const buildPageHtml = (page, slug = '') => {
     )
     .join('');
 
+  const relatedHtml = (page.related || [])
+    .map((slug) => {
+      const relatedPage = pages.find((item) => item.slug === slug);
+      return relatedPage
+        ? '<li><a href="/' + escapeHtml(relatedPage.slug) + '">' + escapeHtml(relatedPage.name) + '</a></li>'
+        : '';
+    })
+    .join('');
+
   const faqHtml = (page.faqs || [])
     .map(
       (faq) => `
@@ -115,14 +124,15 @@ const buildPageHtml = (page, slug = '') => {
     <meta name="twitter:title" content="${escapeHtml(title)}" />
     <meta name="twitter:description" content="${escapeHtml(description)}" />
     <link rel="canonical" href="${canonical}" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <script type="application/ld+json">${faqSchema}</script>
     <script type="application/ld+json">${breadcrumbSchema}</script>
     <style>
       :root {
-        --bg: #0b0f17;
-        --panel: #121a2b;
+        --bg: #000000;
+        --panel: #0c0e1a;
         --text: #edf3ff;
-        --muted: #99a7bf;
+        --muted: #a1a1aa;
         --accent: #8b5cf6;
         --accent-2: #38bdf8;
         --border: rgba(255,255,255,0.1);
@@ -158,17 +168,27 @@ const buildPageHtml = (page, slug = '') => {
   </head>
   <body>
     <main>
-      <nav><a href="${siteUrl}/">Home</a> ${slug ? ` / ${escapeHtml(page.name)}` : ''}</nav>
+      <nav aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span>${escapeHtml(page.name)}</span></nav>
       <div class="hero">
         <h1>${escapeHtml(h1)}</h1>
         <p class="intro">${escapeHtml(intro)}</p>
       </div>
       ${sectionsHtml}
       <section>
+        <h2>Related Services</h2>
+        <ul>${relatedHtml}</ul>
+      </section>
+      <section>
         <h2>Frequently Asked Questions</h2>
         ${faqHtml}
       </section>
-      <a class="cta" href="https://wa.me/918460335032?text=${encodeURIComponent('Hi Connectcare, I would like to discuss hiring requirements.')}">Book a Consultation</a>
+      <section aria-label="Contact ConnectCare">
+        <h2>Discuss your hiring requirements</h2>
+        <p>Contact ConnectCare to describe the role, skills and working arrangement your team needs.</p>
+        <a class="cta" href="mailto:connectcare206@gmail.com?subject=${encodeURIComponent('Technical hiring enquiry')}">Email ConnectCare</a>
+        <a class="cta" href="tel:+918460335032">Call +91 8460335032</a>
+        <a class="cta" href="https://wa.me/918460335032?text=${encodeURIComponent('Hi Connectcare, I would like to discuss hiring requirements.')}">WhatsApp ConnectCare</a>
+      </section>
     </main>
   </body>
 </html>`;
@@ -180,11 +200,16 @@ const routes = [
 ];
 
 for (const { slug, page } of routes) {
+  if (!slug) continue; // Keep Vite's React homepage and its existing design intact.
   const targetDir = slug ? path.join(distDir, slug) : distDir;
   fs.mkdirSync(targetDir, { recursive: true });
   const indexPath = path.join(targetDir, 'index.html');
   fs.writeFileSync(indexPath, buildPageHtml(page, slug), 'utf8');
 }
+
+const notFoundHtml = `<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,follow"><title>Page not found | ConnectCare Services</title><link rel="canonical" href="${siteUrl}/404.html"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#000;color:#fff;font:16px/1.6 Inter,Arial,sans-serif}main{max-width:680px;padding:32px}h1{font-size:clamp(2rem,7vw,4rem);line-height:1.05}p{color:#a1a1aa}a{display:inline-block;margin:12px 12px 0 0;color:#fff;background:#8b5cf6;padding:12px 18px;border-radius:999px;text-decoration:none}</style></head><body><main><p>CONNECTCARE SERVICES</p><h1>Page not found</h1><p>The page may have moved or the address may be incorrect.</p><a href="/">Go to homepage</a><a href="/services">Explore services</a></main></body></html>`;
+fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf8');
 
 const sitemapUrls = ['/', ...pages.map((page) => `/${page.slug}`)]
   .map((route) => `  <url><loc>${siteUrl}${route}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod></url>`)
