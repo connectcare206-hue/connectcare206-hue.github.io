@@ -1,5 +1,11 @@
 module.exports = {
-  content: ['./index.html', './**/*.{js,ts,jsx,tsx}'],
+  content: [
+    './index.html',
+    './App.tsx',
+    './ServicesPage.tsx',
+    './components/**/*.{js,ts,jsx,tsx}',
+    './services/**/*.{js,ts,jsx,tsx}',
+  ],
   theme: {
     extend: {
       fontFamily: {
