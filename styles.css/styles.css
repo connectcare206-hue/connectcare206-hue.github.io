@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body { width: 100%; overflow-x: hidden; }
+  body { font-family: Inter, sans-serif; background: #000; color: #fff; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, .font-heading { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.04em; }
+  ::selection { background: #8b5cf6; color: #fff; }
+}
