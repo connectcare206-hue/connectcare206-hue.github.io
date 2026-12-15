@@ -1,257 +1,275 @@
 [
   {
-    "slug": "dental-appointment-setting",
-    "name": "Dental Appointment Setting",
-    "title": "Dental Appointment Setters for Practices | ConnectCare",
-    "description": "Give your dental team support for patient inquiries, appointment scheduling, confirmations and follow-ups with remote appointment setters from ConnectCare.",
-    "h1": "Dental Appointment Setting Support for Busy Practices",
-    "imageAlt": "ConnectCare remote staffing support for dental appointment scheduling",
-    "intro": "Help patients reach the right person and make it easier to book care. ConnectCare helps dental practices find remote appointment-setting staff for inquiries, scheduling, confirmations and timely follow-up.",
+    "slug": "services",
+    "name": "Services",
+    "title": "Remote Technical Staffing Services | ConnectCare",
+    "description": "Explore remote developer, QA and DevOps staffing from ConnectCare. Find technical talent in India to support your team’s projects, quality and cloud operations.",
+    "h1": "Remote Technical Staffing Services",
+    "imageAlt": "ConnectCare remote technical staffing services for development, QA and DevOps teams",
+    "intro": "ConnectCare helps businesses recruit remote technical professionals from India. Define the skills, responsibilities, working hours and tools your team needs, then interview candidates and choose the people who fit your work.",
     "related": [
-      "accounting-appointment-setting",
-      "digital-marketing-seo",
-      "ai-it-solutions"
+      "dedicated-developers",
+      "qa-testing",
+      "devops-engineering"
     ],
     "sections": [
       {
-        "h": "Support for Dental Clinics and Groups",
-        "p": "For dental clinics, independent practices and multi-location groups that want consistent help managing patient inquiries and appointment workflows. Your practice defines clinical guidance, access rules and communication standards."
+        "h": "Technical talent for your team",
+        "p": "Our role is recruitment and staffing: we help you identify candidates for positions that your business manages. Your team sets priorities, technical direction, access, code review, security practices and delivery decisions."
       },
       {
-        "h": "Patient Booking Tasks",
+        "h": "Explore technical roles",
         "list": [
-          "Respond to new patient inquiries using your approved scripts",
-          "Schedule appointments using your practice calendar and availability",
-          "Confirm upcoming visits and share information your team approves",
-          "Follow up with patients who requested a call or did not complete booking",
-          "Return missed calls and qualify booking requests before routing them"
+          "Dedicated Developers — add software development capacity for products, platforms and internal tools.",
+          "QA & Testing — recruit people to support test planning, manual checks, automation and release confidence.",
+          "DevOps Engineering — find talent for cloud operations, CI/CD, infrastructure automation and monitoring."
         ]
       },
       {
-        "h": "Benefits for Your Front Desk",
-        "p": "A dedicated remote team member can help in-office staff spend more time with patients on site. You set the schedule, tools, escalation process and information staff may access."
-      },
-      {
-        "h": "How the Hiring Process Works",
+        "h": "A hiring process led by your requirements",
         "list": [
-          "Tell us your hours, call volume, systems and communication needs",
-          "We source and screen candidates against your brief",
-          "You interview shortlisted candidates and choose the hire",
-          "Your practice trains the hire on scripts, systems and privacy requirements"
+          "Describe the role, team, tools, schedule and experience needed.",
+          "ConnectCare sources and screens candidates against the brief.",
+          "Your team interviews candidates and selects the hire.",
+          "Your organization handles onboarding, work direction and performance review."
         ]
       },
       {
-        "h": "Why ConnectCare",
-        "p": "ConnectCare is a staffing and recruitment partner. We help businesses find remote professionals from India. Your practice should define patient privacy, consent and applicable healthcare requirements before access is granted."
+        "h": "Start a conversation",
+        "p": "Tell us about the role you want to fill and the work the person will support. We can discuss the hiring brief and candidate requirements before sourcing begins."
       }
     ],
     "faqs": [
       {
-        "q": "Can a remote appointment setter book dental visits?",
-        "a": "Yes. The role can include scheduling with your calendar, availability rules and approved scripts. Your practice sets the process and access."
+        "q": "Does ConnectCare deliver software projects?",
+        "a": "ConnectCare provides recruitment and staffing support. Your business hires and manages the technical professionals and owns project delivery."
       },
       {
-        "q": "Can they follow up on missed calls and inquiries?",
-        "a": "Yes. Missed-call callbacks, inquiry follow-ups and appointment confirmations can be included in the role."
+        "q": "Can I hire for a specific technology stack?",
+        "a": "Yes. Include the languages, frameworks, cloud platforms and experience level in your role brief so candidates can be screened against those needs."
       },
       {
-        "q": "Do they provide dental or clinical advice?",
-        "a": "No. The role is administrative and appointment-focused. Clinical questions should go to qualified dental staff."
-      },
-      {
-        "q": "How should patient information be handled?",
-        "a": "Your practice should define privacy requirements, written agreements, access controls and training before staff handle patient information."
+        "q": "Who manages the selected professionals?",
+        "a": "Your organization sets day-to-day work, technical standards, access permissions and delivery priorities."
       }
     ]
   },
   {
-    "slug": "accounting-appointment-setting",
-    "name": "Accounting Appointment Setting",
-    "title": "Appointment Setters for CPAs & Accountants | ConnectCare",
-    "description": "Connect CPA, bookkeeping and accounting prospects with your firm using remote staff for lead qualification, consultation scheduling and follow-up.",
-    "h1": "Appointment Setting for CPAs, Bookkeepers and Accountants",
-    "imageAlt": "ConnectCare remote staffing for accounting consultations and prospect follow-up",
-    "intro": "Help the right prospects get a timely conversation with your firm. ConnectCare helps accounting practices hire remote staff to qualify inquiries, arrange consultations and keep follow-ups organized.",
+    "slug": "dedicated-developers",
+    "name": "Dedicated Developers",
+    "title": "Dedicated Developers for Your Business | ConnectCare",
+    "description": "Recruit remote developers for web, mobile and software products. ConnectCare helps your team source technical talent in India for your requirements.",
+    "h1": "Dedicated Developers for Your Business",
+    "imageAlt": "Remote software developer staffing support from ConnectCare",
+    "intro": "Add software development capacity through a recruitment process shaped around your product and team. ConnectCare helps businesses source remote developers in India; your organization chooses the hire and leads the work.",
     "related": [
-      "dental-appointment-setting",
-      "digital-marketing-seo",
-      "ai-it-solutions"
+      "qa-testing",
+      "devops-engineering"
     ],
     "sections": [
       {
-        "h": "For CPA Firms and Bookkeeping Businesses",
-        "p": "For CPA firms, bookkeeping companies, accounting firms and independent accountants that want support at the first step of their client pipeline. Your firm defines its services, lead criteria and handoff rules."
+        "h": "When additional development capacity helps",
+        "p": "A dedicated developer can support a product roadmap, an internal platform or a defined backlog when your existing team needs more hands. Before hiring, identify the work the role will own, the skills needed and how the new teammate will work with your engineers."
       },
       {
-        "h": "Prospect and Calendar Support",
+        "h": "Developer capabilities to include in a brief",
         "list": [
-          "Respond to prospective client inquiries using approved information",
-          "Ask agreed qualification questions and record the answers",
-          "Schedule consultations based on advisor availability",
-          "Follow up with prospects who need a reminder or next step",
-          "Maintain calendars and pass notes to the right team member"
+          "Frontend work for web interfaces and client-side applications.",
+          "Backend development for APIs, services, data handling and integrations.",
+          "Full stack work across a defined frontend and backend environment.",
+          "Mobile development for products using your selected platform and tools.",
+          "Maintenance, code review, bug resolution and documentation in your existing workflow."
         ]
       },
       {
-        "h": "Benefits for Your Team",
-        "p": "A remote appointment setter can help your team respond consistently while accountants focus on client work. Your firm retains control of pricing, eligibility decisions, professional advice and client engagements."
+        "h": "Problems a dedicated hire can help address",
+        "p": "Teams may need support to maintain a backlog, replace a missing skill, build a feature or improve software they already operate. A clear role description helps candidates understand the codebase, expectations and collaboration style. Hiring alone does not guarantee a delivery date or product outcome; those depend on scope, decisions, review and the wider team."
       },
       {
-        "h": "How the Hiring Process Works",
+        "h": "Use cases",
         "list": [
-          "Share target clients, hours, calendar tools and qualification criteria",
-          "We source and screen candidates for communication and scheduling skills",
-          "You interview the shortlist and choose the candidate",
-          "Your firm trains the hire on approved responses and escalation paths"
+          "Extending an in-house product team with a specific skill set.",
+          "Supporting a planned feature or platform improvement.",
+          "Maintaining and improving an existing application.",
+          "Adding capacity for integrations, testing fixes or technical documentation."
         ]
       },
       {
-        "h": "Why ConnectCare",
-        "p": "ConnectCare supports remote staffing and recruitment from India. We help you find candidates for your workflow; your firm manages the calendar, client relationships and any regulated accounting advice."
+        "h": "How recruitment works",
+        "list": [
+          "Share your product context, stack, responsibilities, seniority and working arrangement.",
+          "ConnectCare sources and screens candidates against those requirements.",
+          "Your team reviews work history, interviews candidates and selects the person.",
+          "Your company manages onboarding, repository access, code review and ongoing priorities."
+        ]
+      },
+      {
+        "h": "Benefits and responsibilities",
+        "p": "A dedicated remote professional can give your team focused capacity and continuity within your established workflow. Your organization retains ownership of architecture, security, intellectual property, code review, delivery planning and performance management."
       }
     ],
     "faqs": [
       {
-        "q": "Can the appointment setter qualify leads?",
-        "a": "Yes. Define qualification questions and what to record, then route prospects using your process."
+        "q": "Can developers work with our existing team?",
+        "a": "Yes. Describe your collaboration tools, overlap hours, review process and team structure in the hiring brief."
       },
       {
-        "q": "Can they manage consultations on our calendar?",
-        "a": "Yes. Calendar scheduling and reminders can be included. Your firm controls availability, permissions and booking rules."
+        "q": "Which technologies can we request?",
+        "a": "Specify the languages, frameworks, platforms and experience you need. Candidate availability depends on the role and current market."
       },
       {
-        "q": "Will they provide tax or accounting advice?",
-        "a": "No. The role focuses on intake, scheduling and follow-up. Advice stays with your qualified accounting team."
+        "q": "Does ConnectCare build or maintain our software?",
+        "a": "ConnectCare supports recruitment and staffing. Your business directs the developer’s work and owns software delivery and maintenance."
       },
       {
-        "q": "Can this support an independent practice?",
-        "a": "Yes. The role can suit the inquiry volume, services and schedule of an independent accountant or larger firm."
+        "q": "How should we prepare for a dedicated developer?",
+        "a": "Define responsibilities, access rules, onboarding, code review standards, communication expectations and the first priorities for the role."
       }
     ]
   },
   {
-    "slug": "digital-marketing-seo",
-    "name": "Digital Marketing & SEO Staffing",
-    "title": "Digital Marketing & SEO Staffing | ConnectCare",
-    "description": "Hire remote marketing and SEO talent to support keyword research, on-page and technical SEO, local search, content workflows and lead generation.",
-    "h1": "Remote Digital Marketing and SEO Talent",
-    "imageAlt": "ConnectCare remote staffing for digital marketing and SEO roles",
-    "intro": "Build capacity for your marketing roadmap with remote professionals matched to your needs. ConnectCare helps businesses find marketing and SEO talent to support research, optimization, content and campaign workflows.",
+    "slug": "qa-testing",
+    "name": "QA & Testing",
+    "title": "QA & Software Testing Services | ConnectCare",
+    "description": "Recruit remote QA professionals to support test planning, manual testing, automation and release checks. ConnectCare sources talent to match your process.",
+    "h1": "QA & Software Testing Staffing",
+    "imageAlt": "Remote quality assurance and software testing staffing from ConnectCare",
+    "intro": "Find remote QA talent to support the quality process your team already runs. ConnectCare helps businesses recruit testing professionals in India, while your team defines coverage, approves releases and owns product quality.",
     "related": [
-      "ai-it-solutions",
-      "dental-appointment-setting",
-      "accounting-appointment-setting"
+      "dedicated-developers",
+      "devops-engineering"
     ],
     "sections": [
       {
-        "h": "SEO and Marketing Roles",
-        "p": "This staffing service helps businesses hire remote marketing professionals to work within their own strategy and tools. Roles may support:",
+        "h": "Support for software quality workflows",
+        "p": "QA professionals can help teams turn requirements into checks, exercise application flows and report issues clearly. The work should fit your product, development cycle, risk level and release process."
+      },
+      {
+        "h": "Testing capabilities to consider",
         "list": [
-          "Keyword and competitor research",
-          "On-page SEO checks, metadata and content optimization",
-          "Technical SEO audits and issue tracking",
-          "Local SEO listings and location-page workflows",
-          "Content calendars, briefs and publishing coordination",
-          "Campaign reporting, traffic analysis and lead-generation support"
+          "Manual functional testing against agreed acceptance criteria.",
+          "Regression checks for core user journeys and existing features.",
+          "Test case design, execution notes and defect documentation.",
+          "Automation support using the frameworks and languages your team selects.",
+          "Cross-browser, device or API checks when they match your product needs."
         ]
       },
       {
-        "h": "Support Your Growth Strategy",
-        "p": "Add capacity for recurring research and execution tasks so your team can focus on priorities. Rankings, traffic and lead volumes depend on many factors; no performance outcome is guaranteed."
+        "h": "Problems QA staffing can help address",
+        "p": "A team may need more consistent test execution, broader regression coverage or extra support during active development. A QA hire can help surface issues earlier in the workflow, but testing cannot prove that software is defect-free. Coverage, environment quality, product complexity and engineering response all affect results."
       },
       {
-        "h": "How the Hiring Process Works",
+        "h": "Use cases",
         "list": [
-          "Describe your channels, tools, audience and deliverables",
-          "We source candidates with relevant marketing skills",
-          "You review experience, interview and choose your hire",
-          "Your team sets goals, approves content and monitors results"
+          "Supporting a web or mobile product release cycle.",
+          "Maintaining a repeatable regression checklist.",
+          "Working with developers to reproduce and document defects.",
+          "Helping establish test cases for new features and integrations."
         ]
       },
       {
-        "h": "Why ConnectCare",
-        "p": "ConnectCare helps businesses recruit remote professionals from India. Your team retains strategy, approvals, accounts and campaign ownership; we help find talent that fits your operating model."
+        "h": "Recruitment and working process",
+        "list": [
+          "Describe the product, test types, tools, devices and collaboration needs.",
+          "ConnectCare sources and screens candidates against your QA role.",
+          "Your team interviews, reviews relevant experience and makes the selection.",
+          "Your QA and engineering leads set test priorities, access and release decisions."
+        ]
+      },
+      {
+        "h": "Benefits and responsibilities",
+        "p": "QA staffing can add focused test capacity and clearer defect reporting to your development process. Your company remains responsible for acceptance criteria, test environments, prioritization, risk decisions, compliance and release approval."
       }
     ],
     "faqs": [
       {
-        "q": "Does ConnectCare run SEO campaigns for clients?",
-        "a": "ConnectCare provides staffing and recruitment support. We help find professionals who can support your SEO and marketing workflows under your direction."
+        "q": "Can a QA professional automate tests?",
+        "a": "You can request automation experience and name your preferred frameworks in the role brief. The selected person works within your team’s approach."
       },
       {
-        "q": "Can candidates support technical and local SEO?",
-        "a": "You can specify technical, on-page, local-search and research skills, and we screen against that brief."
+        "q": "Does testing guarantee bug-free software?",
+        "a": "No. Testing reduces uncertainty and helps identify issues, but no testing process can guarantee that software contains no defects."
       },
       {
-        "q": "Can you guarantee higher rankings or more leads?",
-        "a": "No. Results depend on competition, site quality, budgets and other factors. We do not guarantee rankings or traffic."
+        "q": "Who decides whether a release is ready?",
+        "a": "Your product and engineering owners set release criteria and make the release decision."
       },
       {
-        "q": "What should we prepare before hiring?",
-        "a": "Define goals, channels, tools, approvals, reporting expectations and the tasks your new team member will own."
+        "q": "Can QA support manual and automated testing?",
+        "a": "Yes, if the role requires both. Define the balance of test design, manual execution and automation work before sourcing."
       }
     ]
   },
   {
-    "slug": "ai-it-solutions",
-    "name": "AI & IT Staffing",
-    "title": "AI & IT Solutions for Growing Businesses | ConnectCare",
-    "description": "Find remote AI and IT talent for automation, chatbot, integration, technical support and technology consulting workflows matched to your business needs.",
-    "h1": "Remote AI and IT Talent for Growing Businesses",
-    "imageAlt": "ConnectCare remote staffing for AI, IT support and technology roles",
-    "intro": "Bring in the technical skills your team needs to explore automation and improve everyday operations. ConnectCare helps businesses recruit remote AI and IT professionals for roles defined by your requirements.",
+    "slug": "devops-engineering",
+    "name": "DevOps Engineering",
+    "title": "DevOps Engineering Services | ConnectCare",
+    "description": "Recruit remote DevOps engineers for cloud operations, CI/CD, infrastructure automation and monitoring. ConnectCare sources candidates for your technical requirements.",
+    "h1": "DevOps Engineering Staffing",
+    "imageAlt": "Remote DevOps engineering staffing and recruitment from ConnectCare",
+    "intro": "Recruit remote DevOps talent to support the platforms and operating practices your organization owns. ConnectCare helps source candidates in India; your engineering team sets architecture, approvals, security and production access.",
     "related": [
-      "digital-marketing-seo",
-      "dental-appointment-setting",
-      "accounting-appointment-setting"
+      "dedicated-developers",
+      "qa-testing"
     ],
     "sections": [
       {
-        "h": "AI and IT Roles You Can Recruit",
-        "p": "ConnectCare is a staffing and recruitment partner, not a managed IT or software implementation provider. We can help source talent to support:",
+        "h": "Cloud and delivery operations support",
+        "p": "DevOps professionals work across development and operations practices to help teams automate repeatable tasks, improve deployment workflows and maintain reliable infrastructure. The right responsibilities depend on your systems, maturity and risk controls."
+      },
+      {
+        "h": "Capabilities to define in your role",
         "list": [
-          "AI-assisted business process and workflow automation",
-          "Chatbot planning, configuration and conversation support",
-          "Integration and data workflow tasks",
-          "IT helpdesk and user support",
-          "Technology research and consulting support",
-          "Business process mapping and optimization"
+          "CI/CD pipeline configuration and maintenance for your chosen tools.",
+          "Infrastructure as code and repeatable environment setup.",
+          "Cloud resource operations on platforms used by your organization.",
+          "Monitoring, alerting, incident documentation and operational runbooks.",
+          "Container and deployment workflow support where relevant to your stack."
         ]
       },
       {
-        "h": "Practical Support for Your Team",
-        "p": "Remote professionals can help maintain a defined backlog, support users and move agreed technical tasks forward. You set architecture, security requirements, tool access and technical approvals."
+        "h": "Operational problems the role can help with",
+        "p": "Teams may need support to reduce manual release steps, document environments, improve deployment visibility or maintain cloud operations. A DevOps hire can contribute to those efforts under your team’s direction. Availability, reliability and cost outcomes depend on architecture, workload, controls and continuous operational ownership."
       },
       {
-        "h": "How the Hiring Process Works",
+        "h": "Use cases",
         "list": [
-          "Share the problem, systems, skills and security expectations",
-          "We source and screen candidates against the role",
-          "You interview candidates and select the person who fits",
-          "Your team owns onboarding, implementation decisions and priorities"
+          "Supporting engineering teams that need consistent release workflows.",
+          "Improving infrastructure documentation and repeatability.",
+          "Maintaining monitoring and alerting routines.",
+          "Helping manage cloud operations within established security policies."
         ]
       },
       {
-        "h": "Why ConnectCare",
-        "p": "We help businesses find remote talent from India for roles that fit their teams. Clear requirements, controlled access and your technical review process support a practical engagement."
+        "h": "Recruitment and engagement process",
+        "list": [
+          "Share your cloud platform, tools, responsibilities, on-call expectations and access requirements.",
+          "ConnectCare sources and screens candidates against your brief.",
+          "Your engineering team interviews and selects the candidate.",
+          "Your company controls provisioning, least-privilege access, approvals and operational decisions."
+        ]
+      },
+      {
+        "h": "Benefits and responsibilities",
+        "p": "A remote DevOps professional can add capacity for automation and platform operations. Your organization owns infrastructure architecture, security reviews, incident command, change approval, production access and service-level decisions."
       }
     ],
     "faqs": [
       {
-        "q": "Does ConnectCare build AI chatbots or provide managed IT support?",
-        "a": "ConnectCare provides staffing and recruitment support. We can help you find talent for chatbot, automation or IT roles that your team manages."
+        "q": "Can DevOps candidates support our current cloud platform?",
+        "a": "Name the platform, tooling and environment in the role brief so candidates can be screened for relevant experience."
       },
       {
-        "q": "Can you source staff for AI automation projects?",
-        "a": "Share the tools, experience and responsibilities required. We use that brief to identify and screen candidates."
+        "q": "Will ConnectCare manage our cloud infrastructure?",
+        "a": "ConnectCare provides recruitment and staffing support. Your organization manages the infrastructure and decides what access the hire receives."
       },
       {
-        "q": "Who controls system security and access?",
-        "a": "Your business sets access permissions, security policies, approvals and training before a hire works with company systems or data."
+        "q": "Should the role include on-call work?",
+        "a": "If needed, specify hours, escalation expectations, compensation arrangements and incident responsibilities before recruitment."
       },
       {
-        "q": "Can the role include ongoing IT support?",
-        "a": "Yes, if required. Define service hours, support channels, escalation criteria and responsibilities before recruiting."
+        "q": "Can a DevOps hire guarantee uptime or lower cloud costs?",
+        "a": "No. Those outcomes depend on systems, workloads, architecture, operations and business decisions; they are not guaranteed by hiring."
       }
     ]
   }
