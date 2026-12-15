@@ -140,12 +140,12 @@ export const Layout: React.FC<{ children: React.ReactNode; onActionTrigger?: (ty
               <p className="mt-6 md:mt-8 text-sm md:text-base text-slate-500 font-light max-w-sm leading-relaxed">Scaling businesses into global brands through premium India-based talent hubs. ISO 9001:2015 Certified Excellence.</p>
             </div>
             <div className="font-manrope">
-              <h4 className="text-white text-[9px] font-bold mb-6 md:mb-8 uppercase tracking-[0.4em]">Sectors</h4>
+              <h4 className="text-white text-[9px] font-bold mb-6 md:mb-8 uppercase tracking-[0.4em]">Technical Services</h4>
               <ul className="space-y-3 md:space-y-4 text-xs text-slate-600 font-bold uppercase tracking-widest">
-                <li className="hover:text-purple-400 cursor-pointer transition-colors">IT & Engineering</li>
-                <li className="hover:text-purple-400 cursor-pointer transition-colors">Finance Hub</li>
-                <li className="hover:text-purple-400 cursor-pointer transition-colors">CX Excellence</li>
-                <li className="hover:text-purple-400 cursor-pointer transition-colors">Solar Energy</li>
+                <li><a href="/services#services" className="hover:text-purple-400 transition-colors">All Services</a></li>
+                <li><a href="/dedicated-developers" className="hover:text-purple-400 transition-colors">Dedicated Developers</a></li>
+                <li><a href="/qa-testing" className="hover:text-purple-400 transition-colors">QA Testing</a></li>
+                <li><a href="/devops-engineering" className="hover:text-purple-400 transition-colors">DevOps Engineering</a></li>
               </ul>
             </div>
             <div className="font-manrope">
