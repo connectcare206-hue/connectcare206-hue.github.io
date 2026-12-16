@@ -102,6 +102,18 @@ const App: React.FC = () => {
       window.history.pushState({}, '', '/');
       setPath('/');
       document.title = 'Remote Staffing Company in India | ConnectCare Services';
+      document.querySelector('meta[name="description"]')?.setAttribute(
+        'content',
+        'Hire skilled remote professionals from India for Australia, UK, USA and global businesses. Reduce hiring costs with dedicated remote staffing and recruitment outsourcing.',
+      );
+      document.querySelector('meta[name="robots"]')?.setAttribute('content', 'index,follow');
+      document.querySelector('meta[property="og:title"]')?.setAttribute(
+        'content',
+        'Remote Staffing Company in India | ConnectCare Services',
+      );
+      document.querySelector('meta[property="og:url"]')?.setAttribute('content', 'https://connectcare.co.in/');
+      document.querySelector('link[rel="canonical"]')?.setAttribute('href', 'https://connectcare.co.in/');
+      document.querySelectorAll('script[data-seo="faq"], script[data-seo="breadcrumb"]').forEach((node) => node.remove());
     }
 
     if (target === 'home') {

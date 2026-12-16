@@ -19,9 +19,48 @@ export const SeoLinks: React.FC<{ go: (to: string) => void; current?: string }> 
 
 export const LandingPage: React.FC<{ page: any; go: (to: string) => void; onContact: () => void }> = ({ page, go, onContact }) => {
   useEffect(() => {
+    const setMeta = (selector: string, content: string) => {
+      document.querySelector(selector)?.setAttribute('content', content);
+    };
+    const setCanonical = `https://connectcare.co.in/${page.slug}`;
+
     document.title = page.title;
-    document.querySelector('meta[name="description"]')?.setAttribute('content', page.description);
-    document.querySelector('link[rel="canonical"]')?.setAttribute('href', `https://connectcare.co.in/${page.slug}`);
+    setMeta('meta[name="description"]', page.description);
+    setMeta('meta[name="robots"]', 'index,follow');
+    setMeta('meta[property="og:title"]', page.title);
+    setMeta('meta[property="og:description"]', page.description);
+    setMeta('meta[property="og:url"]', setCanonical);
+    setMeta('meta[name="twitter:title"]', page.title);
+    setMeta('meta[name="twitter:description"]', page.description);
+    document.querySelector('link[rel="canonical"]')?.setAttribute('href', setCanonical);
+
+    const faqSchema = document.createElement('script');
+    faqSchema.type = 'application/ld+json';
+    faqSchema.dataset.seo = 'faq';
+    faqSchema.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: page.faqs.map((faq: any) => ({
+        '@type': 'Question',
+        name: faq.q,
+        acceptedAnswer: { '@type': 'Answer', text: faq.a },
+      })),
+    });
+
+    const breadcrumbSchema = document.createElement('script');
+    breadcrumbSchema.type = 'application/ld+json';
+    breadcrumbSchema.dataset.seo = 'breadcrumb';
+    breadcrumbSchema.textContent = JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://connectcare.co.in/' },
+        { '@type': 'ListItem', position: 2, name: page.name, item: setCanonical },
+      ],
+    });
+
+    document.querySelectorAll('script[data-seo="faq"], script[data-seo="breadcrumb"]').forEach((node) => node.remove());
+    document.head.append(faqSchema, breadcrumbSchema);
   }, [page]);
 
   return (
