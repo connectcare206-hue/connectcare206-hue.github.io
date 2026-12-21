@@ -171,7 +171,7 @@ const App: React.FC = () => {
                       initial={{ opacity: 0, x: -30 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ duration: 1, ease: 'easeOut' }}
-                      className="font-heading font-extrabold leading-[0.95] tracking-tighter mb-8 md:mb-10 text-4xl sm:text-5xl md:text-6xl lg:text-7xl"
+                      className="font-heading font-extrabold leading-[0.95] tracking-tighter mb-8 md:mb-10 text-[1.75rem] sm:text-5xl md:text-6xl lg:text-7xl text-balance break-words mt-6"
                     >
                       Remote Staffing &amp; <br className="hidden md:block" />
                       <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-400">Recruitment Outsourcing from India</span>

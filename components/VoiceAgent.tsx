@@ -207,7 +207,7 @@ export const VoiceAgent: React.FC = () => {
       )}
       <div className="flex flex-col gap-4 items-end">
         {showTooltip && !isActive && (
-          <div className="bg-purple-600 text-white px-5 py-2.5 rounded-2xl font-bold text-[9px] uppercase tracking-widest shadow-2xl animate-bounce mb-2 border border-purple-400/30">
+          <div className="hidden sm:block bg-purple-600 text-white px-5 py-2.5 rounded-2xl font-bold text-[9px] uppercase tracking-widest shadow-2xl animate-bounce mb-2 border border-purple-400/30">
             Speak to the Consultant <Icons.IconArrowRight size={10} className="inline ml-2 rotate-90" />
           </div>
         )}
