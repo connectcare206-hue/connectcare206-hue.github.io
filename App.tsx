@@ -14,6 +14,7 @@ import { IndustriesSection } from './components/IndustriesSection';
 
 const WA_NUMBER = "918460335032";
 const getWaLink = (msg: string) => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+const SERVICES_PATH = '/services';
 
 const SolarEclipseLogo = () => (
   <div className="relative w-64 h-64 sm:w-80 sm:h-80 md:w-[450px] md:h-[450px] lg:w-[500px] lg:h-[500px] flex items-center justify-center">
@@ -59,7 +60,6 @@ const SolarEclipseLogo = () => (
 );
 
 const App: React.FC = () => {
-  const [view, setView] = useState<'home' | 'services'>('home');
   const [path, setPath] = useState(window.location.pathname.replace(/\/$/, '') || '/');
 
   React.useEffect(() => {
@@ -75,6 +75,14 @@ const App: React.FC = () => {
   };
 
   const seoPage = SEO_PAGES.find((p) => '/' + p.slug === path);
+  const isServicesPage = path === SERVICES_PATH;
+
+  React.useEffect(() => {
+    if (seoPage) return;
+    document.title = isServicesPage
+      ? 'Remote Staffing Services & Industries | ConnectCare Services'
+      : 'Remote Staffing Company in India | ConnectCare Services';
+  }, [isServicesPage, seoPage]);
   const [activeInquiryTrigger, setActiveInquiryTrigger] = useState<{ type: InquiryType; key: number } | null>(null);
 
   const handleHeroAction = (type: InquiryType) => {
@@ -89,30 +97,25 @@ const App: React.FC = () => {
     window.open(getWaLink(message), '_blank');
   };
 
+  const scrollToId = (id: string, delay = 60) => {
+    window.setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' }), delay);
+  };
+
   const handleNavigate = (target: NavigationTarget) => {
-    setView('home');
-    const targetIds: Record<Exclude<NavigationTarget, 'home'>, string> = {
-      services: 'services',
-      industries: 'industries',
-      about: 'about',
-      contact: 'contact',
-    };
-
-    if (window.location.pathname !== '/') {
-      window.history.pushState({}, '', '/');
-      setPath('/');
-      document.title = 'Remote Staffing Company in India | ConnectCare Services';
-    }
-
-    if (target === 'home') {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (target === 'contact') {
+      scrollToId('contact', 0);
       return;
     }
 
-    window.setTimeout(
-      () => document.getElementById(targetIds[target])?.scrollIntoView({ behavior: 'smooth', block: 'start' }),
-      40,
-    );
+    const destination = target === 'services' || target === 'industries' ? SERVICES_PATH : '/';
+    if (path !== destination) {
+      go(destination);
+    } else if (target === 'home' || target === 'services') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    if (target === 'industries') scrollToId('industries', 700);
+    if (target === 'about') scrollToId('about', 700);
   };
 
   const getProcessIcon = (iconName: string) => {
@@ -145,7 +148,7 @@ const App: React.FC = () => {
             <LandingPage page={seoPage} go={go} onContact={() => handleWhatsAppAction("Hi Connectcare, I'd like to hire remote staff from India.")} />
             <SeoLinks go={go} current={seoPage.slug} />
           </motion.div>
-        ) : view === 'home' ? (
+        ) : !isServicesPage ? (
           <motion.div
             key="home"
             initial={{ opacity: 0 }}
@@ -171,7 +174,7 @@ const App: React.FC = () => {
                       initial={{ opacity: 0, x: -30 }}
                       animate={{ opacity: 1, x: 0 }}
                       transition={{ duration: 1, ease: 'easeOut' }}
-                      className="font-heading font-extrabold leading-[0.95] tracking-tighter mb-8 md:mb-10 text-4xl sm:text-5xl md:text-6xl lg:text-7xl"
+                      className="font-heading font-extrabold leading-[0.95] tracking-tighter mb-8 md:mb-10 text-[1.75rem] sm:text-5xl md:text-6xl lg:text-7xl text-balance break-words mt-6"
                     >
                       Remote Staffing &amp; <br className="hidden md:block" />
                       <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-blue-400 to-cyan-400">Recruitment Outsourcing from India</span>
@@ -214,8 +217,6 @@ const App: React.FC = () => {
               </div>
             </section>
 
-            <ServicesPage onAction={() => handleWhatsAppAction("Hi Connectcare, I'd like to discuss staffing services.")} />
-            <IndustriesSection />
             <AICostCalculator onSavingsClaimed={() => handleWhatsAppAction("Hi Connectcare, show me how to optimize my ROI with offshore talent.")} />
 
             <div className="w-full">
@@ -263,6 +264,7 @@ const App: React.FC = () => {
             className="w-full"
           >
             <ServicesPage onAction={() => handleWhatsAppAction("Hi Connectcare, I'd like to scale my company.")} />
+            <IndustriesSection />
           </motion.div>
         )}
       </AnimatePresence>
