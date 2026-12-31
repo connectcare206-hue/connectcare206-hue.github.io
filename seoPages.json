@@ -1,47 +1,89 @@
 [
   {
     "slug": "dedicated-developers",
-    "name": "Dedicated Developers",
-    "title": "Hire Dedicated Developers from India | ConnectCare",
-    "description": "Scale your development team with skilled dedicated developers from India. Cost-effective offshore software development solutions.",
-    "h1": "Hire Dedicated Developers from India",
-    "intro": "Access a pool of experienced developers available exclusively for your projects. Our dedicated developers integrate seamlessly with your team and work in your timezone.",
+    "name": "Accounting & Bookkeeping Services",
+    "title": "Accounting & Bookkeeping Services | ConnectCare",
+    "description": "Hire dedicated remote accountants, bookkeepers, and CPA-support staff from India capable of supporting auditing, financial reporting, reconciliations, payroll, and tax preparation.",
+    "h1": "Dedicated Remote Accountants & Bookkeepers for Global Businesses",
+    "intro": "Hire experienced remote accountants and bookkeepers from India to manage your daily accounting, financial reporting, reconciliations, tax preparation support and bookkeeping operations. We provide dedicated staff for CPA, accountant and bookkeeper roles who are capable of auditing. Our professionals work according to your business hours, accounting standards, software requirements and internal processes.",
     "sections": [
       {
-        "h": "Why Choose Our Dedicated Developers",
-        "p": "Our dedicated developers bring years of experience and expertise across multiple technologies and domains.",
+        "h": "Our Accounting & Bookkeeping Capabilities",
+        "p": "Dedicated remote accounting, bookkeeping, tax support, payroll and audit-ready financial professionals tailored to your firm or business."
+      },
+      {
+        "h": "1. Year-End Accounting & Financial Reporting",
         "list": [
-          "Experienced professionals with proven track records",
-          "Full-time commitment to your projects",
-          "Regular communication and progress updates",
-          "Flexible engagement models tailored to your needs",
-          "Cost savings up to 60% compared to local hiring"
+          "Preparation of year-end financial statements for companies, trusts and partnerships.",
+          "Preparation of year-end adjusting and closing journal entries.",
+          "Review of trial balances and general ledger accounts.",
+          "Balance sheet and profit & loss account reconciliations.",
+          "Fixed asset register maintenance, additions, disposals and depreciation calculations.",
+          "Preparation of financial statements and supporting schedules.",
+          "Accounts finalisation and year-end workpaper preparation.",
+          "Audit-ready financial records and documentation."
         ]
       },
       {
-        "h": "Technology Stack",
-        "p": "Our developers are proficient in latest technologies and frameworks.",
+        "h": "2. Bookkeeping & Reconciliation",
         "list": [
-          "Frontend: React, Vue, Angular, Next.js",
-          "Backend: Node.js, Python, Java, PHP, .NET",
-          "Mobile: React Native, Flutter, Swift, Kotlin",
-          "Cloud: AWS, Azure, Google Cloud",
-          "Databases: PostgreSQL, MongoDB, MySQL, Redis"
+          "Daily, weekly and monthly bookkeeping.",
+          "Recording sales, purchases, expenses and journal entries.",
+          "Bank, credit card and payment gateway reconciliations.",
+          "Accounts Payable (AP) and Accounts Receivable (AR).",
+          "Debtor and creditor ageing analysis.",
+          "General ledger maintenance and reconciliation.",
+          "Intercompany account reconciliation.",
+          "Suspense account investigation and adjustments.",
+          "Monthly management reports."
+        ]
+      },
+      {
+        "h": "3. Tax & Compliance Accounting Support",
+        "list": [
+          "Preparation of indirect tax workings and reconciliations.",
+          "VAT, GST, BAS and sales tax preparation support.",
+          "Payroll tax and withholding reconciliations.",
+          "Tax-related journal entries and supporting schedules.",
+          "Preparation of tax workpapers for professional review.",
+          "Compliance documentation and reporting support."
+        ]
+      },
+      {
+        "h": "4. Payroll & Employee Accounting",
+        "list": [
+          "Payroll processing and reconciliation.",
+          "Employee salary and wage calculations.",
+          "Payroll journal entries.",
+          "Leave, pension and superannuation tracking.",
+          "PAYG and payroll liability reconciliations.",
+          "Payroll reports and employee payment records."
+        ]
+      },
+      {
+        "h": "5. Accounts Payable & Receivable",
+        "list": [
+          "Supplier invoice processing and verification.",
+          "Customer invoicing and payment allocation.",
+          "Vendor and customer account reconciliation.",
+          "Outstanding payment follow-ups.",
+          "Aged debtor and creditor reports.",
+          "Expense verification and categorisation."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "How quickly can you provide dedicated developers?",
-        "a": "We typically deploy developers within 48 hours of finalizing requirements."
+        "q": "Do you provide dedicated staff for CPA, accountant and bookkeeper roles capable of auditing?",
+        "a": "Yes. We provide dedicated remote accountants, bookkeepers and CPA-support professionals who maintain audit-ready financial records, supporting schedules and year-end workpapers capable of supporting audits."
       },
       {
-        "q": "Can I replace or change the developer?",
-        "a": "Yes, we ensure satisfaction. If a developer doesn't fit, we can provide replacements."
+        "q": "Can your accountants and bookkeepers work in our timezone and accounting software?",
+        "a": "Yes. Our professionals work according to your business hours, accounting standards, software requirements and internal processes."
       },
       {
-        "q": "What about timezone compatibility?",
-        "a": "Our developers work in your timezone with full overlap hours for better collaboration."
+        "q": "How quickly can we onboard dedicated accounting and bookkeeping staff?",
+        "a": "We shortlist vetted candidates aligned to your requirements so you can interview, select and onboard dedicated staff smoothly."
       }
     ]
   },
