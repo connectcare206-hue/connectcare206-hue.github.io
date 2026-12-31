@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/dedicated-developers",
+      "destination": "/remote-accountants-bookkeepers",
+      "statusCode": 301
+    },
+    {
+      "source": "/qa-testing",
+      "destination": "/appointment-setting-lead-generation",
+      "statusCode": 301
+    }
+  ],
   "rewrites": [
     {
       "source": "/((?!assets/|sitemap\\.xml$|robots\\.txt$).*)",
