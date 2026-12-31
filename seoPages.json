@@ -89,48 +89,83 @@
   },
   {
     "slug": "qa-testing",
-    "name": "QA & Testing",
-    "title": "Quality Assurance & Testing Services | ConnectCare",
-    "description": "Comprehensive QA and testing solutions. Manual and automated testing services to ensure software quality and reliability.",
-    "h1": "Professional QA & Testing Services",
-    "intro": "Ensure your software meets the highest quality standards with our comprehensive QA and testing services. From manual to automated testing, we've got you covered.",
+    "name": "Appointment Setting & Lead Generation AI + Human Services",
+    "title": "Appointment Setting & Lead Generation AI + Human Services | ConnectCare",
+    "description": "Dedicated lead generation, appointment setting, and AI + human-powered customer support for Dental, Solar, IT & SaaS, and Real Estate businesses.",
+    "h1": "Appointment Setting & Lead Generation AI + Human Services",
+    "intro": "We provide dedicated lead generation, appointment setting and AI-powered customer support solutions for businesses across the Dental, Solar, IT and Real Estate industries. Our approach combines intelligent automation with skilled human professionals to support customer engagement and business growth.",
     "sections": [
       {
-        "h": "Our Testing Services",
-        "p": "We provide end-to-end testing solutions across all platforms and technologies.",
+        "h": "Our Industry Focus",
+        "p": "Our services can be tailored to the specific requirements of:",
         "list": [
-          "Functional Testing",
-          "Performance & Load Testing",
-          "Security Testing",
-          "Mobile App Testing",
-          "Automation Testing",
-          "Regression Testing"
+          "Dental: Patient enquiries, appointment booking, confirmations and follow-ups.",
+          "Solar: Prospect identification, lead qualification and sales consultation scheduling.",
+          "IT & SaaS: B2B prospecting, product demonstrations and sales appointment setting.",
+          "Real Estate: Buyer and seller enquiries, property consultation scheduling and lead follow-ups."
         ]
       },
       {
-        "h": "Testing Expertise",
-        "p": "Our QA engineers are certified and experienced in industry-standard testing tools.",
+        "h": "1. B2B Lead Generation",
+        "p": "Identify and connect with potential customers and business decision-makers who match your ideal customer profile.",
         "list": [
-          "Selenium, Appium, Cypress",
-          "JIRA, TestRail, Zephyr",
-          "LoadRunner, JMeter",
-          "Manual testing across devices",
-          "Test automation frameworks"
+          "Targeted B2B prospect and company research.",
+          "Industry-specific lead database development.",
+          "Decision-maker and key contact identification.",
+          "Business email address and phone number research.",
+          "LinkedIn prospecting and outreach.",
+          "Identification of business owners, CEOs, directors and other key decision-makers.",
+          "Lead list building, data verification and enrichment.",
+          "CRM database management and organisation.",
+          "Competitor and market research."
+        ]
+      },
+      {
+        "h": "2. Appointment Setting",
+        "p": "Our appointment setting professionals combine personalised human communication with AI-assisted tools to engage prospects, qualify enquiries and schedule appointments for your business.",
+        "list": [
+          "Inbound and outbound appointment setting.",
+          "AI-assisted and human-led cold calling and warm calling.",
+          "Personalised email and LinkedIn outreach.",
+          "Automated and manual follow-up calls and emails.",
+          "Lead qualification and prospect screening.",
+          "Calendar management and meeting scheduling.",
+          "Product demonstrations and consultation booking.",
+          "Appointment confirmations and reminders.",
+          "No-show follow-ups and appointment rescheduling.",
+          "CRM updates and appointment tracking."
+        ]
+      },
+      {
+        "h": "3. AI + Human-Powered Customer Support",
+        "p": "Deliver responsive customer support by combining AI-powered assistance with trained human professionals. Our hybrid approach helps manage customer enquiries, improve response times and maintain meaningful customer interactions.",
+        "list": [
+          "AI chatbot and initial customer enquiry handling.",
+          "Human-assisted customer communication and support.",
+          "Website visitor engagement and enquiry qualification.",
+          "Automated enquiry routing and ticket management.",
+          "AI-assisted customer query categorisation.",
+          "Personalised email and follow-up communication.",
+          "Customer appointment booking and scheduling.",
+          "CRM updates and customer information management.",
+          "AI-assisted conversation summaries and reporting.",
+          "Escalation of complex enquiries to human support professionals.",
+          "Customer feedback collection and follow-ups."
         ]
       }
     ],
     "faqs": [
       {
-        "q": "What testing methodologies do you follow?",
-        "a": "We follow industry best practices including Agile testing, BDD, and continuous testing methodologies."
+        "q": "Which industries do your lead generation and appointment setting services cover?",
+        "a": "We tailor our services for Dental, Solar, IT & SaaS, and Real Estate businesses, covering patient or prospect enquiries, lead qualification, demonstrations and consultation scheduling."
       },
       {
-        "q": "Can you test legacy applications?",
-        "a": "Yes, we have expertise in testing both modern and legacy applications across various platforms."
+        "q": "How does your AI + human hybrid approach work?",
+        "a": "Intelligent automation handles initial enquiries, routing, categorisation, reminders and summaries, while trained human professionals lead outreach, qualification, complex support escalations and personalised follow-ups."
       },
       {
-        "q": "How do you ensure test coverage?",
-        "a": "We use comprehensive test planning and tools to ensure maximum coverage and catch critical issues."
+        "q": "Do you manage CRM updates and ongoing follow-ups?",
+        "a": "Yes. Our team handles CRM database management, appointment tracking, no-show follow-ups, rescheduling and customer feedback collection."
       }
     ]
   },
